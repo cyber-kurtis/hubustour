@@ -1,0 +1,22 @@
+<!-- @dsCard group="Type" viewport="700x170" name="Mono numerals" subtitle="JetBrains Mono — costs, codes, tabular figures" -->
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body{ margin:0; padding:22px; background:var(--surface-card); font-family:var(--font-sans); }
+  .row{ display:flex; gap:28px; align-items:flex-end; flex-wrap:wrap; }
+  .block .big{ font-family:var(--font-mono); font-weight:700; font-size:30px; color:var(--brand-navy); font-variant-numeric:tabular-nums; }
+  .block .lbl{ font-size:var(--fs-caption); color:var(--text-muted); margin-top:4px; }
+  .pill{ font-family:var(--font-mono); font-size:13px; font-weight:500; background:var(--surface-sunken);
+         padding:6px 10px; border-radius:var(--radius-sm); color:var(--text-body); }
+  .tok{ font-family:var(--font-mono); font-size:11px; color:var(--text-subtle); margin-top:14px; }
+</style></head>
+<body>
+  <div class="row">
+    <div class="block"><div class="big">€ 1.480,00</div><div class="lbl">Proforma total</div></div>
+    <div class="block"><div class="big">12 / 18</div><div class="lbl">Pax confirmed</div></div>
+    <div class="pill">UST-2026-0417</div>
+    <div class="pill">SPU → DBV</div>
+  </div>
+  <div class="tok">--font-mono · tabular-nums for aligned columns of money &amp; counts</div>
+</body></html>

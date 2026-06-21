@@ -1,0 +1,25 @@
+<!-- @dsCard group="Colors" viewport="700x140" name="Navy ramp" subtitle="--navy-50 → 950 · structure, depth, text" -->
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body{ margin:0; padding:20px; background:var(--surface-card); font-family:var(--font-sans); }
+  .ramp{ display:flex; border-radius:var(--radius-md); overflow:hidden; box-shadow:var(--shadow-sm); }
+  .cell{ flex:1; height:84px; display:flex; flex-direction:column; justify-content:flex-end; padding:8px 9px; }
+  .n{ font-family:var(--font-mono); font-size:10px; font-weight:700; }
+</style></head>
+<body>
+  <div class="ramp" id="ramp"></div>
+  <script>
+    const steps = [50,100,200,300,400,500,600,700,800,900,950];
+    const ramp = document.getElementById('ramp');
+    steps.forEach(s => {
+      const c = document.createElement('div');
+      c.className = 'cell';
+      c.style.background = `var(--navy-${s})`;
+      c.style.color = s <= 300 ? 'var(--navy-900)' : 'rgba(255,255,255,.92)';
+      c.innerHTML = `<span class="n">${s}</span>`;
+      ramp.appendChild(c);
+    });
+  </script>
+</body></html>

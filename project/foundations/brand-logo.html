@@ -1,0 +1,25 @@
+<!-- @dsCard group="Brand" viewport="700x230" name="Logo lockups" subtitle="Wordmark on light and on navy" -->
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body{ margin:0; padding:20px; background:var(--surface-page); font-family:var(--font-sans); }
+  .grid{ display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .panel{ border-radius:var(--radius-lg); padding:28px; display:flex; align-items:center; justify-content:center; min-height:120px; }
+  .light{ background:var(--surface-card); border:1px solid var(--border-subtle); }
+  .navy{ background:var(--surface-navy); }
+  .cap{ font-size:var(--fs-caption); color:var(--text-muted); margin-top:8px; text-align:center; }
+  img{ height:42px; width:auto; }
+</style></head>
+<body>
+  <div class="grid">
+    <div>
+      <div class="panel light"><img src="../assets/logo-ustour-color.png" alt="USTOUR" /></div>
+      <div class="cap">Color wordmark — light surfaces</div>
+    </div>
+    <div>
+      <div class="panel navy"><img src="../assets/logo-ustour-white.png" alt="USTOUR" /></div>
+      <div class="cap">White wordmark — navy surfaces</div>
+    </div>
+  </div>
+</body></html>

@@ -1,0 +1,50 @@
+<!-- @dsCard group="Components" viewport="700x300" name="Launcher — App Tiles & Cards" subtitle="App-icon grid tiles, wide app cards, section headers" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="stylesheet" href="../../styles.css" />
+<script src="https://unpkg.com/lucide@latest"></script>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<style>
+  body{ margin:0; padding:24px; background:var(--surface-page); }
+  .wrap{ display:grid; grid-template-columns: 260px 1fr; gap:28px; align-items:start; max-width:660px; }
+  .grid{ display:grid; grid-template-columns: repeat(3, 1fr); gap:14px 6px; }
+  .stack{ display:flex; flex-direction:column; gap:10px; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script type="text/babel">
+  const { AppTile, AppCard, SectionHeader, Badge } = window.USTOURDesignSystem_6a98ac;
+  function Demo(){
+    return (
+      <div className="wrap">
+        <div>
+          <SectionHeader eyebrow="Operations" title="App grid" />
+          <div className="grid">
+            <AppTile icon="map" label="Tour Builder" tone="orange" />
+            <AppTile icon="calculator" label="Calculator" tone="navy" badge={2} />
+            <AppTile icon="aperture" label="Studio" tone="violet" />
+            <AppTile icon="file-text" label="Proforma" tone="sky" />
+            <AppTile icon="list-checks" label="RLPI" tone="green" online />
+            <AppTile icon="sliders-horizontal" label="Tailor-made" tone="teal" />
+          </div>
+        </div>
+        <div className="stack">
+          <SectionHeader eyebrow="Featured" title="App cards" />
+          <AppCard icon="map" title="Tour Builder" description="Build day-by-day tour programs" tone="orange" />
+          <AppCard icon="radar" title="OzUSTOUR" description="Own-group operations tracking" tone="slate" badge={<Badge tone="amber">Soon</Badge>} />
+          <AppCard icon="aperture" title="Studio" description="Instagram post creator" tone="violet" />
+        </div>
+      </div>
+    );
+  }
+  ReactDOM.createRoot(document.getElementById('root')).render(<Demo />);
+</script>
+</body>
+</html>

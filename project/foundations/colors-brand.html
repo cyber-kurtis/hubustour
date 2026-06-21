@@ -1,0 +1,34 @@
+<!-- @dsCard group="Colors" viewport="700x190" name="Brand colors" subtitle="USTOUR navy + orange — the two anchors" -->
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body{ margin:0; padding:20px; background:var(--surface-card); font-family:var(--font-sans); }
+  .row{ display:flex; gap:16px; }
+  .sw{ flex:1; border-radius:var(--radius-md); overflow:hidden; box-shadow:var(--shadow-sm); }
+  .chip{ height:96px; display:flex; align-items:flex-end; padding:12px; }
+  .meta{ padding:10px 12px; background:var(--surface-card); }
+  .name{ font-weight:var(--fw-bold); font-size:var(--fs-sm); color:var(--text-strong); }
+  .tok{ font-family:var(--font-mono); font-size:var(--fs-caption); color:var(--text-muted); margin-top:2px; }
+  .hex{ font-family:var(--font-mono); font-size:var(--fs-caption); font-weight:700; }
+</style></head>
+<body>
+  <div class="row">
+    <div class="sw">
+      <div class="chip" style="background:var(--brand-navy)"><span class="hex" style="color:#fff">#004090</span></div>
+      <div class="meta"><div class="name">Brand Navy</div><div class="tok">--brand-navy · --navy-600</div></div>
+    </div>
+    <div class="sw">
+      <div class="chip" style="background:var(--brand-orange)"><span class="hex" style="color:#fff">#FF6B1A</span></div>
+      <div class="meta"><div class="name">Brand Orange</div><div class="tok">--brand-orange · --orange-500</div></div>
+    </div>
+    <div class="sw">
+      <div class="chip" style="background:var(--navy-900)"><span class="hex" style="color:#fff">#07203F</span></div>
+      <div class="meta"><div class="name">Navy Deep</div><div class="tok">--brand-navy-deep · --navy-900</div></div>
+    </div>
+    <div class="sw">
+      <div class="chip" style="background:var(--orange-700)"><span class="hex" style="color:#fff">#C44100</span></div>
+      <div class="meta"><div class="name">Orange Ink</div><div class="tok">--brand-orange-ink · --orange-700</div></div>
+    </div>
+  </div>
+</body></html>

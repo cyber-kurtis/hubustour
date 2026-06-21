@@ -1,0 +1,114 @@
+/* ============================================================
+   USTOUR — Color tokens
+   Navy + Orange. Premium, Linear-clean.
+   Base ramps first, then semantic aliases.
+   ============================================================ */
+
+:root {
+  /* ---- Brand: Navy (USTOUR deep blue, measured #004090) ---- */
+  --navy-50:  #eef3fb;
+  --navy-100: #d5e2f5;
+  --navy-200: #adc4ea;
+  --navy-300: #7ba0db;
+  --navy-400: #3f6fc4;
+  --navy-500: #1a52ab;
+  --navy-600: #004090;  /* core brand navy */
+  --navy-700: #00337a;
+  --navy-800: #042a5e;
+  --navy-900: #07203f;
+  --navy-950: #04152a;
+
+  /* ---- Brand: Orange (USTOUR accent, spec #FF6B1A) ---- */
+  --orange-50:  #fff3ec;
+  --orange-100: #ffe1cf;
+  --orange-200: #ffc1a0;
+  --orange-300: #ff9b66;
+  --orange-400: #ff7e3d;
+  --orange-500: #ff6b1a;  /* core brand orange */
+  --orange-600: #ed5400;
+  --orange-700: #c44100;
+  --orange-800: #9a3504;
+  --orange-900: #7c2e08;
+
+  /* ---- Neutral: cool slate, leans subtly navy ---- */
+  --slate-0:   #ffffff;
+  --slate-25:  #fafbfd;
+  --slate-50:  #f4f6fa;
+  --slate-100: #e9edf4;
+  --slate-200: #dbe1ec;
+  --slate-300: #c2cad9;
+  --slate-400: #97a1b5;
+  --slate-500: #6c768c;
+  --slate-600: #4e576b;
+  --slate-700: #3a4256;
+  --slate-800: #262d3d;
+  --slate-900: #161c29;
+  --slate-950: #0d111b;
+
+  /* ---- Semantic status ---- */
+  --green-500: #1f9d6b;
+  --green-50:  #e7f6ef;
+  --amber-500: #e8a317;
+  --amber-50:  #fdf3df;
+  --red-500:   #e0413a;
+  --red-50:    #fbe9e8;
+  --sky-500:   #2693d6;
+  --sky-50:    #e6f3fb;
+
+  /* ============================================================
+     SEMANTIC ALIASES — reference these in components
+     ============================================================ */
+
+  /* Brand */
+  --brand-navy:        var(--navy-600);
+  --brand-navy-deep:   var(--navy-900);
+  --brand-orange:      var(--orange-500);
+  --brand-orange-ink:  var(--orange-700);
+
+  /* Primary action (orange) */
+  --primary:           var(--orange-500);
+  --primary-hover:     var(--orange-600);
+  --primary-press:     var(--orange-700);
+  --on-primary:        #ffffff;
+
+  /* Secondary action (navy) */
+  --secondary:         var(--navy-600);
+  --secondary-hover:   var(--navy-700);
+  --secondary-press:   var(--navy-800);
+  --on-secondary:      #ffffff;
+
+  /* Text */
+  --text-strong:   var(--slate-900);
+  --text-body:     var(--slate-700);
+  --text-muted:    var(--slate-500);
+  --text-subtle:   var(--slate-400);
+  --text-on-navy:  rgba(255,255,255,0.94);
+  --text-on-navy-muted: rgba(255,255,255,0.66);
+  --text-inverse:  #ffffff;
+  --text-link:     var(--navy-600);
+
+  /* Surfaces */
+  --surface-page:    var(--slate-50);
+  --surface-card:    var(--slate-0);
+  --surface-sunken:  var(--slate-100);
+  --surface-raised:  var(--slate-0);
+  --surface-navy:    var(--navy-900);
+  --surface-navy-2:  var(--navy-800);
+
+  /* Borders / hairlines */
+  --border-subtle:  var(--slate-100);
+  --border-default: var(--slate-200);
+  --border-strong:  var(--slate-300);
+  --border-on-navy: rgba(255,255,255,0.12);
+
+  /* Focus */
+  --focus-ring: color-mix(in srgb, var(--orange-500) 55%, transparent);
+
+  /* Tints (chips / soft fills) */
+  --tint-orange:  var(--orange-50);
+  --tint-navy:    var(--navy-50);
+  --tint-green:   var(--green-50);
+  --tint-amber:   var(--amber-50);
+  --tint-red:     var(--red-50);
+  --tint-sky:     var(--sky-50);
+}

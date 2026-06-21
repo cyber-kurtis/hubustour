@@ -1,0 +1,38 @@
+<!-- @dsCard group="Colors" viewport="700x170" name="Status & tints" subtitle="Semantic colors with their soft tint pairs" -->
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body{ margin:0; padding:20px; background:var(--surface-card); font-family:var(--font-sans); }
+  .row{ display:flex; gap:14px; }
+  .item{ flex:1; }
+  .tint{ height:48px; border-radius:var(--radius-sm) var(--radius-sm) 0 0; display:flex; align-items:center; padding:0 12px;
+         font-size:var(--fs-caption); font-weight:var(--fw-bold); }
+  .solid{ height:30px; border-radius:0 0 var(--radius-sm) var(--radius-sm); }
+  .lbl{ margin-top:8px; font-size:var(--fs-caption); color:var(--text-muted); }
+  .lbl b{ color:var(--text-strong); display:block; font-size:var(--fs-sm); }
+</style></head>
+<body>
+  <div class="row">
+    <div class="item">
+      <div class="tint" style="background:var(--tint-green); color:var(--green-500)">Live · Success</div>
+      <div class="solid" style="background:var(--green-500)"></div>
+      <div class="lbl"><b>Green</b>--green-500 / --tint-green</div>
+    </div>
+    <div class="item">
+      <div class="tint" style="background:var(--tint-amber); color:#9a6a04">Beta · Warning</div>
+      <div class="solid" style="background:var(--amber-500)"></div>
+      <div class="lbl"><b>Amber</b>--amber-500 / --tint-amber</div>
+    </div>
+    <div class="item">
+      <div class="tint" style="background:var(--tint-red); color:var(--red-500)">Error · Down</div>
+      <div class="solid" style="background:var(--red-500)"></div>
+      <div class="lbl"><b>Red</b>--red-500 / --tint-red</div>
+    </div>
+    <div class="item">
+      <div class="tint" style="background:var(--tint-sky); color:var(--sky-500)">Info</div>
+      <div class="solid" style="background:var(--sky-500)"></div>
+      <div class="lbl"><b>Sky</b>--sky-500 / --tint-sky</div>
+    </div>
+  </div>
+</body></html>

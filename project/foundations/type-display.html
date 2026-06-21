@@ -1,0 +1,30 @@
+<!-- @dsCard group="Type" viewport="700x230" name="Display & headings" subtitle="Montserrat — extrabold display, bold headings" -->
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body{ margin:0; padding:22px; background:var(--surface-card); font-family:var(--font-sans); color:var(--text-strong); }
+  .stack{ display:flex; flex-direction:column; gap:12px; }
+  .line{ display:flex; align-items:baseline; gap:14px; }
+  .tok{ font-family:var(--font-mono); font-size:11px; color:var(--text-subtle); white-space:nowrap; }
+</style></head>
+<body>
+  <div class="stack">
+    <div class="line">
+      <span style="font-size:var(--fs-display); font-weight:var(--fw-extra); letter-spacing:var(--ls-tighter); line-height:1">Welcome Home</span>
+    </div>
+    <div class="line"><span class="tok">--fs-display · 800</span></div>
+    <div class="line">
+      <span style="font-size:var(--fs-h1); font-weight:var(--fw-bold); letter-spacing:var(--ls-tight)">Your apps, one tap away</span>
+      <span class="tok">--fs-h1 · 700</span>
+    </div>
+    <div class="line">
+      <span style="font-size:var(--fs-h2); font-weight:var(--fw-bold); letter-spacing:var(--ls-tight)">Operations &amp; planning</span>
+      <span class="tok">--fs-h2 · 700</span>
+    </div>
+    <div class="line">
+      <span style="font-size:var(--fs-h3); font-weight:var(--fw-bold)">Recently opened</span>
+      <span class="tok">--fs-h3 · 700</span>
+    </div>
+  </div>
+</body></html>

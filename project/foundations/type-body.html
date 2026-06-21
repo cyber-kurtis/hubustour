@@ -1,0 +1,30 @@
+<!-- @dsCard group="Type" viewport="700x210" name="Body & UI text" subtitle="Title, body, small, caption — the working sizes" -->
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body{ margin:0; padding:22px; background:var(--surface-card); font-family:var(--font-sans); }
+  .stack{ display:flex; flex-direction:column; gap:11px; }
+  .line{ display:flex; align-items:baseline; justify-content:space-between; gap:18px; }
+  .tok{ font-family:var(--font-mono); font-size:11px; color:var(--text-subtle); white-space:nowrap; }
+</style></head>
+<body>
+  <div class="stack">
+    <div class="line">
+      <span style="font-size:var(--fs-title); font-weight:var(--fw-semibold); color:var(--text-strong)">Itinerary Builder — tile title</span>
+      <span class="tok">--fs-title · 600</span>
+    </div>
+    <div class="line">
+      <span style="font-size:var(--fs-body); color:var(--text-body)">Build day-by-day Balkan tours with live pricing and supplier rates.</span>
+      <span class="tok">--fs-body · 400</span>
+    </div>
+    <div class="line">
+      <span style="font-size:var(--fs-sm); color:var(--text-body)">Small — secondary descriptions and metadata.</span>
+      <span class="tok">--fs-sm · 400</span>
+    </div>
+    <div class="line">
+      <span style="font-size:var(--fs-caption); color:var(--text-muted)">Caption — timestamps, helper text, counts.</span>
+      <span class="tok">--fs-caption · 400</span>
+    </div>
+  </div>
+</body></html>
