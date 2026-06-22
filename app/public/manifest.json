@@ -1,0 +1,17 @@
+{
+  "name": "USTOUR App Hub",
+  "short_name": "USTOUR Hub",
+  "description": "Internal app launcher for USTOUR",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07203f",
+  "theme_color": "#07203f",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/assets/icon-mark-orange.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
